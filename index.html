@@ -9,38 +9,86 @@
 <body class="bg-gray-50 text-gray-800 font-sans">
 
     <!-- Header -->
-    <header class="bg-blue-600 text-white py-20 px-6 text-center">
+    <header class="bg-blue-600 text-white py-20 px-6 text-center shadow-lg">
         <h1 class="text-4xl md:text-6xl font-bold">Yogeshwaran M J</h1>
-        <p class="mt-4 text-xl">Aspiring Business Analyst | Data Science Enthusiast</p>
+        <p class="mt-4 text-xl opacity-90">Aspiring Business Analyst | Data Science Enthusiast</p>
+        <div class="mt-6">
+            <a href="mailto:babuyogi482@gmail.com" class="bg-white text-blue-600 px-6 py-2 rounded-full font-bold hover:bg-blue-50 transition">Email Me</a>
+        </div>
     </header>
 
     <!-- About Section -->
     <section class="max-w-4xl mx-auto py-12 px-6">
-        <h2 class="text-3xl font-bold border-b-4 border-blue-500 inline-block mb-6">About Me</h2>
-        <p class="text-lg leading-relaxed">
-            I am a motivated professional transitioning into the world of Data. My goal is to bridge the gap between business problems and technical solutions.
+        <h2 class="text-3xl font-bold border-b-4 border-blue-500 inline-block mb-6">👤 About Me</h2>
+        <p class="text-lg leading-relaxed text-gray-700">
+            I am a motivated professional transitioning into the world of Data. My goal is to bridge the gap between business problems and technical solutions. I am currently building a foundation in Business Analysis with a long-term roadmap toward Data Science.
         </p>
     </section>
 
+    <!-- Toolbox Section -->
+    <section class="max-w-4xl mx-auto py-8 px-6 bg-blue-50 rounded-xl my-6 shadow-sm">
+        <h2 class="text-2xl font-bold mb-6 text-blue-800">🛠 Technical Toolbox</h2>
+        <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse bg-white rounded-lg overflow-hidden">
+                <thead class="bg-blue-600 text-white">
+                    <tr>
+                        <th class="p-4">Category</th>
+                        <th class="p-4">Skills / Tools</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200">
+                    <tr><td class="p-4 font-bold">Data Analysis</td><td class="p-4 text-gray-600">Excel (Pivot Tables, VLOOKUP), SQL (Basic)</td></tr>
+                    <tr><td class="p-4 font-bold">Visualization</td><td class="p-4 text-gray-600">Power BI (Dashboards), Basic Charts</td></tr>
+                    <tr><td class="p-4 font-bold">Programming</td><td class="p-4 text-gray-600">Python (Pandas, NumPy)</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
     <!-- Projects Section -->
-    <section class="bg-white py-12 px-6">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold border-b-4 border-blue-500 inline-block mb-8">Featured Projects</h2>
-            
+    <section class="max-w-4xl mx-auto py-12 px-6">
+        <h2 class="text-3xl font-bold border-b-4 border-blue-500 inline-block mb-8">🚀 Featured Projects</h2>
+        
+        <div class="grid gap-8">
             <!-- Project 1 -->
-            <div class="mb-10 p-6 bg-gray-50 rounded-lg shadow-sm">
-                <h3 class="text-2xl font-semibold text-blue-600">Fabric Demand Analysis</h3>
-                <p class="mt-2 font-bold text-gray-600">Tool: Microsoft Excel</p>
-                <p class="mt-2 italic text-gray-700">Recommended stocking 2x more Cotton in February to avoid "Out of Stock" issues.</p>
+            <div class="p-6 bg-white border border-gray-200 rounded-lg shadow-sm">
+                <h3 class="text-xl font-bold text-blue-600">Fabric Demand Analysis</h3>
+                <p class="text-sm text-gray-500 mb-2">Tool: Microsoft Excel</p>
+                <p class="text-gray-700">Analyzed 1,000 sales records to identify seasonal trends. Recommended a 2x stock increase for Cotton to prevent stockouts.</p>
             </div>
 
-            <!-- Add more projects here later -->
+            <!-- Project 2 -->
+            <div class="p-6 bg-white border border-gray-200 rounded-lg shadow-sm">
+                <h3 class="text-xl font-bold text-blue-600">E-commerce Inventory Database</h3>
+                <p class="text-sm text-gray-500 mb-2">Tool: SQL</p>
+                <p class="text-gray-700">Designed a structured SQL database for product tracking, improving data retrieval speed by 50%.</p>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="p-6 bg-white border border-gray-200 rounded-lg shadow-sm">
+                <h3 class="text-xl font-bold text-blue-600">Interactive Sales Dashboard</h3>
+                <p class="text-sm text-gray-500 mb-2">Tool: Power BI</p>
+                <p class="text-gray-700">Created a visual map and price filters to replace 10 manual reports with one automated dashboard.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="bg-gray-100 py-12 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-6">📈 Learning Roadmap</h2>
+            <ul class="space-y-4 text-lg">
+                <li class="flex items-center"><span class="bg-blue-600 text-white rounded-full h-8 w-8 flex items-center justify-center mr-4 text-sm font-bold">1</span> SQL Joins & Advanced Excel</li>
+                <li class="flex items-center"><span class="bg-blue-600 text-white rounded-full h-8 w-8 flex items-center justify-center mr-4 text-sm font-bold">2</span> Python for Data Cleaning</li>
+                <li class="flex items-center"><span class="bg-blue-600 text-white rounded-full h-8 w-8 flex items-center justify-center mr-4 text-sm font-bold">3</span> Machine Learning for Price Prediction</li>
+            </ul>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-6 text-center">
-        <p>Contact: babuyogi482@gmail.com</p>
+    <footer class="bg-gray-800 text-white py-10 text-center">
+        <p class="mb-2">Connect with me:</p>
+        <a href="https://www.linkedin.com/in/yogeshwaran-m-j-6b3758374" class="text-blue-400 hover:underline">LinkedIn</a>
     </footer>
 
 </body>
